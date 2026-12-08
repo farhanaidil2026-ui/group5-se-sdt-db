@@ -1,0 +1,386 @@
+
+/* =====================================
+   AESS WELCOME DASHBOARD
+   Desktop + Mobile Responsive
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #292929;
+    background: #fffdf0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* MAIN LAYOUT */
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #fffdf0;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 190px;
+    min-width: 190px;
+    min-height: 100vh;
+    padding: 28px 20px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-brand {
+    color: #702333;
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 45px;
+}
+
+.sidebar-heading {
+    font-size: 9px;
+    color: #888888;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 12px;
+    color: #333333;
+}
+
+.nav-link span {
+    font-size: 15px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #f0eaff;
+    color: #6047d9;
+}
+
+.sidebar-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: 35px;
+}
+
+.sidebar-small-link {
+    font-size: 10px;
+    color: #777777;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    background: linear-gradient(
+        120deg,
+        #e9fff0 0%,
+        #dffff0 100%
+    );
+}
+
+/* HEADER */
+
+.top-header {
+    height: 75px;
+    padding: 0 35px;
+    background: #fffdf0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.mobile-brand {
+    display: none;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 10px;
+    color: #555555;
+}
+
+.switch-mode {
+    color: #6047d9;
+}
+
+.notification-icon {
+    font-size: 17px;
+}
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    padding: 28px 35px;
+}
+
+.breadcrumb {
+    font-size: 10px;
+    color: #888888;
+    margin-bottom: 18px;
+}
+
+.welcome-card {
+    width: 100%;
+    min-height: 390px;
+    padding: 45px;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+/* TEXT */
+
+.welcome-text {
+    flex: 1;
+    max-width: 450px;
+}
+
+.welcome-text h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.welcome-text p {
+    max-width: 350px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+.create-profile-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+    border-radius: 7px;
+    background: #6550e8;
+    color: #ffffff;
+    font-size: 11px;
+    transition: 0.2s;
+}
+
+.create-profile-btn:hover {
+    background: #5140c9;
+}
+
+.create-profile-btn span {
+    font-size: 15px;
+}
+
+/* IMAGE */
+
+.welcome-image {
+    width: 220px;
+    height: 220px;
+    padding: 15px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    background: #eaffef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.image-placeholder {
+    display: none;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    font-size: 65px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 160px;
+        min-width: 160px;
+        padding: 25px 14px;
+    }
+
+    .welcome-section {
+        padding: 25px 20px;
+    }
+
+    .welcome-card {
+        padding: 30px;
+    }
+
+    .welcome-image {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .dashboard-layout {
+        display: block;
+        min-height: 100vh;
+        background: linear-gradient(
+            135deg,
+            #e8fff0,
+            #ffffff,
+            #effff5
+        );
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        min-height: 100vh;
+        background: transparent;
+    }
+
+    .top-header {
+        display: none;
+    }
+
+    .mobile-brand {
+        display: block;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        color: #702333;
+        font-size: 10px;
+        font-weight: 800;
+        line-height: 1.35;
+    }
+
+    .welcome-section {
+        min-height: 100vh;
+        padding: 105px 25px 40px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    .breadcrumb {
+        display: none;
+    }
+
+    .welcome-card {
+        width: 100%;
+        min-height: auto;
+        padding: 15px 0;
+        background: transparent;
+        border-radius: 0;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 25px;
+    }
+
+    .welcome-text {
+        width: 100%;
+        max-width: 320px;
+        text-align: center;
+    }
+
+    .welcome-text h1 {
+        font-size: 25px;
+        margin-bottom: 18px;
+    }
+
+    .welcome-image {
+        order: 2;
+        width: 125px;
+        height: 125px;
+        padding: 5px;
+        background: transparent;
+        border-radius: 0;
+    }
+
+    .welcome-text p {
+        order: 3;
+        max-width: 250px;
+        margin: 0 auto 30px;
+        font-size: 14px;
+        line-height: 1.2;
+    }
+
+    .create-profile-btn {
+        order: 4;
+        justify-content: center;
+        width: 210px;
+        padding: 11px 12px;
+        background: #d9d9d9;
+        color: #222222;
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    .create-profile-btn:hover {
+        background: #c9c9c9;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .welcome-section {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .welcome-text h1 {
+        font-size: 23px;
+    }
+
+    .welcome-text p {
+        font-size: 13px;
+    }
+}
