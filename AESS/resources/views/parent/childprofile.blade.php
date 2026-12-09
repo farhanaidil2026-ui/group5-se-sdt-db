@@ -52,6 +52,11 @@
                 <span>▤</span> Parent Dashboard
             </a>
 
+            <a href="{{ route('aac.hub', ['childID' => $child->childID ?? 1]) }}" class="cp-nav-link">
+    <span>💬</span> Communication Board
+</a>
+
+
             <div class="cp-sidebar-bottom">
                 <form method="POST" action="{{ route('logout') }}">
                     @csrf
