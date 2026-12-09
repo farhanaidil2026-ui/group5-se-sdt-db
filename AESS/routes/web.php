@@ -89,3 +89,11 @@ Route::post('/parent/record-voice/upload', [RecordVoiceController::class, 'uploa
     ->name('parent.record-voice.upload');
 
 });
+
+use App\Http\Controllers\CommunicationController;
+
+// P003: Communication Assistance Module (UC006: Access AAC Communication)
+Route::get('/communication/board/{childID?}', [CommunicationController::class, 'loadBoard'])->name('aac.hub');
+Route::get('/communication/category/{category}', [CommunicationController::class, 'getCategoryItems'])->name('aac.submenu');
+Route::post('/communication/request-audio', [CommunicationController::class, 'requestAudio'])->name('aac.requestAudio');
+
