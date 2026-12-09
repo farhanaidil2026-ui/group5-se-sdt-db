@@ -1,0 +1,705 @@
+
+/* ==========================================
+   AESS CHILD PROFILE
+   Desktop + Mobile
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.child-profile-page {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    background: #eaf8ef;
+}
+
+.child-profile-page a {
+    text-decoration: none;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.cp-header {
+    height: 76px;
+    width: 100%;
+    padding: 0 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffbea;
+    border-bottom: 1px solid #eee9d9;
+}
+
+.cp-brand {
+    color: #702333;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: 0.3px;
+}
+
+.cp-header-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 12px;
+}
+
+.cp-header-right span {
+    color: #555555;
+}
+
+.cp-header-right a {
+    color: #6651c8;
+}
+
+.cp-header-right a:last-child {
+    font-size: 20px;
+}
+
+/* ==========================================
+   MAIN LAYOUT
+========================================== */
+
+.cp-layout {
+    display: flex;
+    min-height: calc(100vh - 76px);
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.cp-sidebar {
+    width: 215px;
+    min-width: 215px;
+    padding: 32px 18px;
+    background: #ffffff;
+    border-right: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.cp-sidebar-title {
+    margin-bottom: 22px;
+    padding-left: 10px;
+    color: #999999;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.cp-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 13px;
+    margin-bottom: 7px;
+    border-radius: 9px;
+    color: #555555;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.cp-nav-link span {
+    width: 18px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.cp-nav-link:hover {
+    background: #f6f2ff;
+    color: #6853c9;
+}
+
+.cp-nav-link.active {
+    background: #eeeaff;
+    color: #6650c8;
+    font-weight: 700;
+}
+
+.cp-sidebar-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: auto;
+    padding: 30px 12px 10px;
+}
+
+.cp-sidebar-bottom a {
+    color: #777777;
+    font-size: 11px;
+}
+
+.cp-sidebar-bottom a:hover {
+    color: #6650c8;
+}
+
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+
+.cp-main {
+    flex: 1;
+    min-width: 0;
+    padding: 35px 4.5% 45px;
+    background: linear-gradient(
+        135deg,
+        #e9fff0 0%,
+        #e4f8f1 55%,
+        #eaf8f8 100%
+    );
+}
+
+.cp-breadcrumb {
+    margin-bottom: 17px;
+    color: #888888;
+    font-size: 11px;
+}
+
+.cp-page-title {
+    margin-bottom: 25px;
+    color: #333333;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+/* ==========================================
+   FORM
+========================================== */
+
+.cp-form {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* ==========================================
+   PHOTO + CHILD INFORMATION CARD
+========================================== */
+
+.cp-information-card {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 30px;
+    align-items: center;
+    padding: 28px;
+    margin-bottom: 20px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.035);
+}
+
+/* PHOTO */
+
+.cp-photo-column {
+    width: 100%;
+}
+
+.cp-photo-upload {
+    width: 100%;
+    height: 175px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: #fffbea;
+    border: 1.5px dashed #ded5b8;
+    border-radius: 11px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cp-photo-upload:hover {
+    background: #fff7df;
+    border-color: #c9b978;
+}
+
+.cp-photo-upload input[type="file"] {
+    display: none;
+}
+
+.cp-photo-upload img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#photo-placeholder {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    color: #666666;
+    font-size: 12px;
+}
+
+.cp-camera {
+    font-size: 27px;
+    color: #777777;
+}
+
+.cp-photo-hint {
+    margin-top: 12px;
+    color: #999999;
+    font-size: 10px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* CHILD INFORMATION */
+
+.cp-child-details {
+    min-width: 0;
+}
+
+.cp-child-details h2 {
+    margin-bottom: 22px;
+    color: #333333;
+    font-size: 17px;
+}
+
+.cp-fields-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 22px;
+}
+
+.cp-field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.cp-field label {
+    margin-bottom: 8px;
+    color: #444444;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.cp-field input {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #eee6ca;
+    border-radius: 7px;
+    outline: none;
+    background: #fffbea;
+    color: #333333;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.cp-field input:focus {
+    border-color: #b5a5ed;
+    background: #ffffff;
+}
+
+.cp-field input::placeholder {
+    color: #aaaaaa;
+}
+
+.cp-field input[readonly] {
+    background: #f6f4ed;
+    color: #777777;
+    cursor: default;
+}
+
+/* ==========================================
+   OPTION CARDS
+========================================== */
+
+.cp-option-card {
+    padding: 24px 28px;
+    margin-bottom: 19px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.035);
+}
+
+.cp-option-card h2 {
+    margin-bottom: 8px;
+    color: #333333;
+    font-size: 15px;
+}
+
+.cp-option-card h2 span {
+    color: #e58b8b;
+}
+
+.cp-option-hint {
+    margin-bottom: 17px;
+    color: #999999;
+    font-size: 10px;
+}
+
+/* CHOICE BUTTONS */
+
+.cp-choice-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.cp-choice {
+    position: relative;
+    display: inline-flex;
+    margin: 0;
+    cursor: pointer;
+}
+
+.cp-choice input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.cp-choice span {
+    min-width: 95px;
+    min-height: 39px;
+    padding: 10px 17px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: #effbed;
+    color: #444444;
+    font-size: 11px;
+    transition: 0.2s;
+}
+
+.cp-choice:hover span {
+    border-color: #b7d9b4;
+}
+
+.cp-choice input:checked + span {
+    background: #e9e4ff;
+    border-color: #8c79d9;
+    color: #5d49b5;
+    font-weight: 700;
+}
+
+.cp-choice input:focus-visible + span {
+    outline: 2px solid #8068d5;
+    outline-offset: 3px;
+}
+
+.cp-small-note {
+    margin-top: 15px;
+    color: #999999;
+    font-size: 10px;
+}
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+.cp-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 13px;
+    margin-top: 24px;
+}
+
+.cp-actions button {
+    min-width: 125px;
+    height: 42px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cp-save-button {
+    background: #fff0ed;
+    color: #555555;
+}
+
+.cp-save-button:hover {
+    background: #ffe4df;
+}
+
+.cp-start-button {
+    background: #6852d5;
+    color: #ffffff;
+}
+
+.cp-start-button:hover {
+    background: #5340bd;
+}
+
+/* ==========================================
+   SUCCESS / ERROR
+========================================== */
+
+.cp-message {
+    max-width: 1050px;
+    padding: 13px 16px;
+    margin: 0 auto 18px;
+    border-radius: 8px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.cp-message a {
+    margin-left: 8px;
+    color: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.cp-success {
+    background: #effbed;
+    color: #27633b;
+}
+
+.cp-error {
+    background: #fff0ed;
+    color: #a52a2a;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 950px) {
+
+    .cp-sidebar {
+        width: 175px;
+        min-width: 175px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .cp-main {
+        padding: 30px 25px;
+    }
+
+    .cp-information-card {
+        grid-template-columns: 155px minmax(0, 1fr);
+        gap: 20px;
+        padding: 22px;
+    }
+
+    .cp-photo-upload {
+        height: 150px;
+    }
+
+    .cp-fields-grid {
+        gap: 15px;
+    }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 650px) {
+
+    .cp-header {
+        height: 62px;
+        padding: 0 17px;
+    }
+
+    .cp-brand {
+        font-size: 10px;
+    }
+
+    .cp-header-right {
+        gap: 10px;
+        font-size: 10px;
+    }
+
+    .cp-layout {
+        display: block;
+        min-height: calc(100vh - 62px);
+    }
+
+    .cp-sidebar {
+        display: none;
+    }
+
+    .cp-main {
+        width: 100%;
+        min-height: calc(100vh - 62px);
+        padding: 23px 15px 35px;
+    }
+
+    .cp-breadcrumb {
+        margin-bottom: 13px;
+        font-size: 10px;
+    }
+
+    .cp-page-title {
+        margin-bottom: 19px;
+        font-size: 21px;
+        line-height: 1.35;
+    }
+
+    /* Photo and information stack vertically */
+
+    .cp-information-card {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 23px;
+        padding: 19px 16px;
+        border-radius: 13px;
+    }
+
+    .cp-photo-column {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cp-photo-upload {
+        width: 145px;
+        height: 130px;
+    }
+
+    .cp-photo-hint {
+        max-width: 230px;
+        margin-top: 10px;
+        font-size: 10px;
+    }
+
+    .cp-child-details h2 {
+        margin-bottom: 17px;
+        font-size: 15px;
+    }
+
+    .cp-fields-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .cp-field label {
+        font-size: 11px;
+    }
+
+    .cp-field input {
+        height: 43px;
+        font-size: 12px;
+    }
+
+    /* Favourite and communication cards */
+
+    .cp-option-card {
+        padding: 19px 16px;
+        margin-bottom: 15px;
+        border-radius: 13px;
+    }
+
+    .cp-option-card h2 {
+        font-size: 14px;
+    }
+
+    .cp-option-hint {
+        margin-bottom: 14px;
+    }
+
+    .cp-choice-group {
+        gap: 9px;
+    }
+
+    .cp-choice {
+        flex: 0 0 auto;
+    }
+
+    .cp-choice span {
+        min-width: 85px;
+        min-height: 38px;
+        padding: 9px 12px;
+        font-size: 10px;
+    }
+
+    .cp-communication-group {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cp-communication-group .cp-choice {
+        width: 100%;
+    }
+
+    .cp-communication-group .cp-choice span {
+        width: 100%;
+        justify-content: flex-start;
+        padding-left: 16px;
+    }
+
+    .cp-small-note {
+        font-size: 9px;
+        line-height: 1.5;
+    }
+
+    /* Buttons */
+
+    .cp-actions {
+        justify-content: space-between;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .cp-actions button {
+        flex: 1;
+        min-width: 0;
+        height: 43px;
+        font-size: 11px;
+    }
+
+    .cp-message {
+        font-size: 11px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .cp-header {
+        padding: 0 12px;
+    }
+
+    .cp-header-right {
+        gap: 7px;
+        font-size: 9px;
+    }
+
+    .cp-main {
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .cp-page-title {
+        font-size: 19px;
+    }
+
+    .cp-information-card,
+    .cp-option-card {
+        padding: 15px 12px;
+    }
+
+    .cp-choice span {
+        min-width: 75px;
+        padding: 8px 9px;
+        font-size: 9px;
+    }
+}

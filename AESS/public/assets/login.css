@@ -1,0 +1,465 @@
+
+/* =========================================
+   AESS SIGN IN PAGE
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.login-body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fffced;
+    color: #292929;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.login-header {
+    width: 100%;
+    height: 75px;
+    padding: 0 6.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+
+.login-brand {
+    color: #702333;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: 0.2px;
+}
+
+.login-back {
+    color: #555;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+/* =========================================
+   MAIN DESKTOP LAYOUT
+========================================= */
+
+.login-main {
+    flex: 1;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 25px 6.5% 65px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    column-gap: 90px;
+}
+
+/* =========================================
+   LEFT BRANDING AREA
+========================================= */
+
+.login-visual {
+    position: relative;
+    width: 100%;
+    height: 390px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.shape {
+    position: absolute;
+    pointer-events: none;
+}
+
+.shape-pink {
+    width: 70%;
+    height: 55%;
+    top: 0;
+    left: 0;
+    background: #fff0e9;
+    border-radius: 35px 30px 55px 30px;
+}
+
+.shape-green {
+    width: 75%;
+    height: 55%;
+    bottom: 0;
+    right: 0;
+    background: #effbed;
+    border-radius: 65px 45px 35px 55px;
+}
+
+.login-visual-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    text-align: center;
+}
+
+.login-visual-content h2 {
+    color: #702333;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.35;
+    margin-bottom: 25px;
+}
+
+/* Logo */
+
+.autism-logo {
+    display: block;
+    width: 175px;
+    height: 175px;
+    max-width: 65%;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+/* =========================================
+   RIGHT LOGIN FORM
+========================================= */
+
+.login-form-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-form-wrapper {
+    width: 100%;
+    max-width: 390px;
+}
+
+.login-form-wrapper h1 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 28px;
+}
+
+/* =========================================
+   INPUT FIELDS
+========================================= */
+
+.login-input-group {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 17px;
+}
+
+.input-icon {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-icon svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: #222;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.login-input-group input {
+    width: 100%;
+    height: 43px;
+    padding: 0 13px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: #fff;
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.12);
+    font-size: 13px;
+    color: #333;
+}
+
+.login-input-group input:focus {
+    box-shadow: 0 0 0 2px #b9d0ff;
+}
+
+/* Password */
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    padding-right: 43px;
+}
+
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    width: 23px;
+    height: 23px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.toggle-password svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: #333;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* =========================================
+   FORGOT PASSWORD
+========================================= */
+
+.login-forgot {
+    text-align: right;
+    margin-top: -8px;
+    margin-bottom: 25px;
+    font-size: 10px;
+}
+
+.login-forgot a {
+    color: #3159b7;
+    text-decoration: none;
+}
+
+.login-forgot a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   SIGN IN BUTTON
+========================================= */
+
+.login-submit {
+    display: block;
+    width: 100%;
+    height: 42px;
+    border: none;
+    border-radius: 7px;
+    background: #292929;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.login-submit:hover {
+    background: #702333;
+}
+
+/* =========================================
+   REGISTER
+========================================= */
+
+.login-register {
+    margin-top: 22px;
+    text-align: center;
+    color: #333;
+    font-size: 11px;
+}
+
+.login-register a {
+    color: #3159b7;
+    text-decoration: none;
+}
+
+.login-register a:hover {
+    text-decoration: underline;
+}
+
+/* ERROR */
+
+.login-error {
+    margin-bottom: 18px;
+    padding: 11px 13px;
+    border-radius: 7px;
+    background: #fff0ed;
+    color: #a52a2a;
+    font-size: 13px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .login-main {
+        column-gap: 40px;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .login-visual {
+        height: 340px;
+    }
+
+    .autism-logo {
+        width: 145px;
+        height: 145px;
+    }
+
+    .login-visual-content h2 {
+        font-size: 15px;
+    }
+
+    .login-form-wrapper {
+        max-width: 350px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .login-body {
+        background: #fffced;
+    }
+
+    .login-container {
+        min-height: 100vh;
+    }
+
+    .login-header {
+        height: 65px;
+        padding: 0 22px;
+    }
+
+    .login-brand {
+        font-size: 11px;
+    }
+
+    .login-back {
+        font-size: 11px;
+    }
+
+    .login-main {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+
+        width: 100%;
+        padding: 10px 22px 40px;
+    }
+
+    /* Branding section */
+
+    .login-visual {
+        height: 265px;
+        min-height: 265px;
+        width: 100%;
+    }
+
+    .shape-pink {
+        width: 82%;
+        height: 58%;
+        top: 0;
+        left: 0;
+    }
+
+    .shape-green {
+        width: 85%;
+        height: 58%;
+        right: 0;
+        bottom: 0;
+    }
+
+    .login-visual-content h2 {
+        font-size: 14px;
+        margin-bottom: 12px;
+    }
+
+    .autism-logo {
+        width: 130px;
+        height: 130px;
+        max-width: 60%;
+    }
+
+    /* Form section */
+
+    .login-form-section {
+        width: 100%;
+    }
+
+    .login-form-wrapper {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .login-form-wrapper h1 {
+        font-size: 23px;
+        margin-bottom: 23px;
+    }
+
+    .login-input-group {
+        gap: 12px;
+        margin-bottom: 17px;
+    }
+
+    .input-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    .input-icon svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .login-input-group input {
+        height: 44px;
+        font-size: 13px;
+    }
+
+    .login-forgot {
+        font-size: 10px;
+        margin-bottom: 22px;
+    }
+
+    .login-submit {
+        height: 40px;
+        width: 145px;
+        margin: 0 auto;
+        border-radius: 7px;
+    }
+
+    .login-register {
+        margin-top: 20px;
+        font-size: 10px;
+    }
+}

@@ -1,53 +1,38 @@
 
 <?php
 
-use PHPMailer\PHPMailer\PHPMailer;
-use PHPMailer\PHPMailer\Exception;
+return [
 
-require_once __DIR__ . "/../vendor/autoload.php";
+    'default' => env('MAIL_MAILER', 'smtp'),
 
-function sendAessEmail($recipientEmail, $recipientName, $subject, $htmlBody)
-{
-    $mail = new PHPMailer(true);
+    'mailers' => [
 
-    try {
+        'smtp' => [
+            'transport' => 'smtp',
+            'scheme' => env('MAIL_SCHEME', 'smtp'),
+            'url' => env('MAIL_URL'),
+            'host' => env('MAIL_HOST', 'smtp.gmail.com'),
+            'port' => env('MAIL_PORT', 587),
+            'username' => env('MAIL_USERNAME'),
+            'password' => env('MAIL_PASSWORD'),
+            'timeout' => null,
+            'local_domain' => env('MAIL_EHLO_DOMAIN'),
+        ],
 
-        $mail->isSMTP();
+        'log' => [
+            'transport' => 'log',
+            'channel' => env('MAIL_LOG_CHANNEL'),
+        ],
 
-        $mail->Host = "smtp.gmail.com";
-        $mail->SMTPAuth = true;
+        'array' => [
+            'transport' => 'array',
+        ],
 
-        $mail->Username = "limning0429@gmail.com";
+    ],
 
-        // Enter your NEW Google App Password locally.
-        // Do not share it or upload it to GitHub.
-        $mail->Password = "efcl efkt zhec goij";
+    'from' => [
+        'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
+        'name' => env('MAIL_FROM_NAME', 'AESS Support System'),
+    ],
 
-        $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
-        $mail->Port = 587;
-
-        $mail->CharSet = "UTF-8";
-
-        $mail->setFrom(
-            "limning0429@gmail.com",
-            "efcl efkt zhec goij"
-        );
-
-        $mail->addAddress($recipientEmail, $recipientName);
-
-        $mail->isHTML(true);
-        $mail->Subject = $subject;
-        $mail->Body = $htmlBody;
-        $mail->AltBody = strip_tags($htmlBody);
-
-        $mail->send();
-
-        return true;
-
-    } catch (Exception $e) {
-
-        error_log("AESS Mail Error: " . $mail->ErrorInfo);
-
-        return false;
-    }
-}
+];
